@@ -23,7 +23,7 @@ export default function Home() {
           <p className="text-base font-extralight text-white/60 leading-relaxed tracking-wide mb-6">
             <span className="text-white/80">3SixtyOne Degrees</span> is
             changing that. Purpose-built software, shaped by real construction
-            projects across Australia and New Zealand.
+            experience across Australia and New Zealand.
           </p>
           <p className="text-base font-extralight text-white/60 leading-relaxed tracking-wide">
             The launch is close. But first — help us pick the face of it.
