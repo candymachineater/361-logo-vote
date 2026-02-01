@@ -17,22 +17,16 @@ export default function Home() {
           className="animate-fadeIn mb-16"
           style={{ animationDelay: "200ms" }}
         >
-          <p className="text-base font-light text-white/80 leading-relaxed tracking-wide mb-6">
-            <span className="text-white">3SixtyOne Degrees</span> is a
-            software engineering company delivering bespoke solutions for the{" "}
-            <span className="text-white">
-              ANZ construction industry
-            </span>
-            .
+          <p className="text-lg font-light text-white/80 leading-relaxed tracking-wide mb-8">
+            Software has transformed every major industry except one.
           </p>
           <p className="text-base font-extralight text-white/60 leading-relaxed tracking-wide mb-6">
-            From project management platforms to compliance tooling, our
-            software is purpose-built for the unique demands of construction
-            across Australia and New Zealand.
+            <span className="text-white/80">3SixtyOne Degrees</span> is
+            changing that. Purpose-built software, shaped by real construction
+            projects across Australia and New Zealand.
           </p>
           <p className="text-base font-extralight text-white/60 leading-relaxed tracking-wide">
-            The launch is approaching — but first, the identity needs to be
-            right. That&apos;s where you come in.
+            The launch is close. But first — help us pick the face of it.
           </p>
         </div>
 
