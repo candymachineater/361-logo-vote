@@ -20,7 +20,7 @@ export function LogoGrid({
 }: LogoGridProps) {
   if (logos.length === 0) {
     return (
-      <div className="text-center py-16 text-white/30">
+      <div className="text-center py-16 text-white/50">
         <p className="text-lg font-extralight tracking-wide">No logos uploaded yet.</p>
       </div>
     );

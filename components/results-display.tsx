@@ -19,7 +19,7 @@ export function ResultsDisplay({
   return (
     <div>
       <div className="text-center mb-10">
-        <p className="text-white/30 text-sm font-extralight tracking-wider">
+        <p className="text-white/50 text-sm font-extralight tracking-wider">
           {totalVotes} vote{totalVotes !== 1 ? "s" : ""} cast
         </p>
       </div>
@@ -28,10 +28,10 @@ export function ResultsDisplay({
         {results.map((result, index) => (
           <div
             key={result.logo.id}
-            className="flex items-center gap-5 rounded-lg p-4 border border-white/5 hover:border-white/10 transition-all duration-300 animate-fadeIn"
+            className="flex items-center gap-5 rounded-lg p-4 border border-white/10 hover:border-white/20 transition-all duration-300 animate-fadeIn"
             style={{ animationDelay: `${index * 100}ms` }}
           >
-            <div className="text-2xl font-extralight text-white/20 w-8 text-center">
+            <div className="text-2xl font-extralight text-white/40 w-8 text-center">
               {index + 1}
             </div>
             <div className="w-14 h-14 relative rounded-md overflow-hidden bg-white flex-shrink-0">
@@ -56,12 +56,12 @@ export function ResultsDisplay({
                     }}
                   />
                 </div>
-                <span className="text-xs font-extralight text-white/40 w-14 text-right tracking-wider">
+                <span className="text-xs font-extralight text-white/60 w-14 text-right tracking-wider">
                   {result.points} pts
                 </span>
               </div>
               {showBreakdown && (
-                <div className="mt-1.5 flex gap-4 text-[11px] text-white/25 font-extralight tracking-wider">
+                <div className="mt-1.5 flex gap-4 text-[11px] text-white/50 font-extralight tracking-wider">
                   <span>1st: {result.firstPlace}</span>
                   <span>2nd: {result.secondPlace}</span>
                   <span>3rd: {result.thirdPlace}</span>
@@ -73,7 +73,7 @@ export function ResultsDisplay({
       </div>
 
       {results.length === 0 && (
-        <p className="text-center text-white/20 py-12 font-extralight tracking-wide">
+        <p className="text-center text-white/50 py-12 font-extralight tracking-wide">
           No votes yet.
         </p>
       )}

@@ -44,7 +44,7 @@ export function VoteSelector({ logos, onSubmit }: VoteSelectorProps) {
   return (
     <div>
       <div className="mb-10 text-center">
-        <p className="text-white/40 font-extralight tracking-wide mb-4">
+        <p className="text-white/60 font-extralight tracking-wide mb-4">
           Select your top 3 in order of preference
         </p>
         <div className="flex justify-center gap-4">
@@ -57,7 +57,7 @@ export function VoteSelector({ logos, onSubmit }: VoteSelectorProps) {
                 className={`px-5 py-2 rounded-full text-sm transition-all duration-300 ${
                   logo
                     ? "bg-white text-black font-light"
-                    : "bg-white/5 text-white/30 font-extralight border border-white/10"
+                    : "bg-white/5 text-white/50 font-extralight border border-white/15"
                 }`}
               >
                 {labels[i]}{logo ? `: ${logo.name}` : ""}
@@ -87,7 +87,7 @@ export function VoteSelector({ logos, onSubmit }: VoteSelectorProps) {
           {submitting ? "Submitting..." : "Submit Vote"}
         </button>
         {selected.length > 0 && selected.length < 3 && (
-          <p className="text-white/25 text-xs mt-3 font-extralight tracking-wider">
+          <p className="text-white/50 text-xs mt-3 font-extralight tracking-wider">
             Select {3 - selected.length} more
           </p>
         )}

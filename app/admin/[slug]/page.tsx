@@ -94,37 +94,37 @@ export default function AdminPage({
           <h1 className="text-4xl font-extralight text-white tracking-tight mb-2">
             361° Admin
           </h1>
-          <p className="text-white/30 font-extralight tracking-wide">
+          <p className="text-white/60 font-extralight tracking-wide">
             Upload logos and view voting results.
           </p>
         </div>
 
         {/* Upload Section */}
         <section className="mb-20 animate-fadeIn" style={{ animationDelay: "100ms" }}>
-          <h2 className="text-sm font-light text-white/40 tracking-widest uppercase mb-6">
+          <h2 className="text-sm font-light text-white/60 tracking-widest uppercase mb-6">
             Upload Logo
           </h2>
           <UploadZone onUpload={handleUpload} />
-          <div className="mt-4 p-4 rounded-lg border border-white/5">
-            <p className="text-xs font-extralight text-white/25 tracking-wider leading-relaxed">
-              Upload guidelines: Use logos with a <span className="text-white/40">white background</span> and
-              a <span className="text-white/40">square (1:1) aspect ratio</span> for consistency. PNG or SVG format preferred.
+          <div className="mt-4 p-4 rounded-lg border border-white/10">
+            <p className="text-xs font-extralight text-white/50 tracking-wider leading-relaxed">
+              Upload guidelines: Use logos with a <span className="text-white/70">white background</span> and
+              a <span className="text-white/70">square (1:1) aspect ratio</span> for consistency. PNG or SVG format preferred.
             </p>
           </div>
         </section>
 
         {/* Logo Management */}
         <section className="mb-20 animate-fadeIn" style={{ animationDelay: "200ms" }}>
-          <h2 className="text-sm font-light text-white/40 tracking-widest uppercase mb-6">
+          <h2 className="text-sm font-light text-white/60 tracking-widest uppercase mb-6">
             Uploaded Logos
-            <span className="ml-2 text-white/20">{logos.length}</span>
+            <span className="ml-2 text-white/40">{logos.length}</span>
           </h2>
           <LogoGrid logos={logos} onDelete={handleDelete} />
         </section>
 
         {/* Results */}
         <section className="animate-fadeIn" style={{ animationDelay: "300ms" }}>
-          <h2 className="text-sm font-light text-white/40 tracking-widest uppercase mb-6">
+          <h2 className="text-sm font-light text-white/60 tracking-widest uppercase mb-6">
             Voting Results
           </h2>
           <ResultsDisplay

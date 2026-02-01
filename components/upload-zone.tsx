@@ -69,16 +69,16 @@ export function UploadZone({ onUpload }: UploadZoneProps) {
         onDrop={handleDrop}
         className={`border border-dashed rounded-lg p-10 text-center transition-all duration-300 ${
           dragging
-            ? "border-white/40 bg-white/5"
-            : "border-white/10 hover:border-white/20"
+            ? "border-white/50 bg-white/5"
+            : "border-white/20 hover:border-white/30"
         }`}
       >
-        <p className="text-white/40 font-extralight tracking-wide mb-1">
+        <p className="text-white/60 font-extralight tracking-wide mb-1">
           {selectedFile ? selectedFile.name : "Drag & drop a logo image"}
         </p>
         <button
           onClick={() => inputRef.current?.click()}
-          className="text-white/60 hover:text-white/80 font-extralight text-sm tracking-wide transition-colors duration-200 underline underline-offset-4 decoration-white/20 hover:decoration-white/40"
+          className="text-white/70 hover:text-white/90 font-extralight text-sm tracking-wide transition-colors duration-200 underline underline-offset-4 decoration-white/30 hover:decoration-white/50"
         >
           or browse files
         </button>
@@ -93,7 +93,7 @@ export function UploadZone({ onUpload }: UploadZoneProps) {
 
       {/* Upload Guidelines */}
       <div className="mt-4 px-1">
-        <p className="text-white/20 text-xs font-extralight tracking-wider">
+        <p className="text-white/50 text-xs font-extralight tracking-wider">
           Guidelines: White background, square ratio (1:1). PNG or SVG preferred.
         </p>
       </div>
@@ -105,7 +105,7 @@ export function UploadZone({ onUpload }: UploadZoneProps) {
             value={name}
             onChange={(e) => setName(e.target.value)}
             placeholder="Logo name"
-            className="px-4 py-2 bg-white/5 border border-white/10 rounded-lg text-sm font-extralight text-white placeholder:text-white/20 focus:outline-none focus:border-white/30 transition-colors duration-200"
+            className="px-4 py-2 bg-white/5 border border-white/15 rounded-lg text-sm font-extralight text-white placeholder:text-white/40 focus:outline-none focus:border-white/40 transition-colors duration-200"
           />
           <button
             onClick={handleSubmit}
