@@ -81,7 +81,7 @@ export function GeometricBg() {
           const dist = Math.sqrt(dx * dx + dy * dy);
 
           if (dist < connectionDistance) {
-            const opacity = (1 - dist / connectionDistance) * 0.06;
+            const opacity = (1 - dist / connectionDistance) * 0.18;
             ctx.strokeStyle = `rgba(255, 255, 255, ${opacity})`;
             ctx.beginPath();
             ctx.moveTo(points[i].x, points[i].y);
@@ -93,7 +93,7 @@ export function GeometricBg() {
 
       // Draw points
       for (const p of points) {
-        ctx.fillStyle = "rgba(255, 255, 255, 0.04)";
+        ctx.fillStyle = "rgba(255, 255, 255, 0.12)";
         ctx.beginPath();
         ctx.arc(p.x, p.y, 1.5, 0, Math.PI * 2);
         ctx.fill();
@@ -123,8 +123,7 @@ export function GeometricBg() {
   return (
     <canvas
       ref={canvasRef}
-      className="fixed inset-0 pointer-events-none"
-      style={{ zIndex: 0 }}
+      className="fixed inset-0 pointer-events-none z-0"
     />
   );
 }
