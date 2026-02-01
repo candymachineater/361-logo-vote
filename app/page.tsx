@@ -17,22 +17,22 @@ export default function Home() {
           className="animate-fadeIn mb-16"
           style={{ animationDelay: "200ms" }}
         >
-          <p className="text-base font-extralight text-white/50 leading-relaxed tracking-wide mb-6">
-            We&apos;re <span className="text-white/70">3SixtyOne Degrees</span>{" "}
-            — a software engineering company building bespoke solutions for the{" "}
-            <span className="text-white/70">
+          <p className="text-base font-light text-white/80 leading-relaxed tracking-wide mb-6">
+            <span className="text-white">3SixtyOne Degrees</span> is a
+            software engineering company delivering bespoke solutions for the{" "}
+            <span className="text-white">
               ANZ construction industry
             </span>
             .
           </p>
-          <p className="text-base font-extralight text-white/35 leading-relaxed tracking-wide mb-6">
-            From project management platforms to compliance tools, we&apos;re
-            creating software that understands the unique challenges of
-            construction in Australia and New Zealand.
+          <p className="text-base font-extralight text-white/60 leading-relaxed tracking-wide mb-6">
+            From project management platforms to compliance tooling, our
+            software is purpose-built for the unique demands of construction
+            across Australia and New Zealand.
           </p>
-          <p className="text-base font-extralight text-white/35 leading-relaxed tracking-wide">
-            We&apos;re getting ready to launch — but first, we need to settle on
-            our identity. That&apos;s where you come in.
+          <p className="text-base font-extralight text-white/60 leading-relaxed tracking-wide">
+            The launch is approaching — but first, the identity needs to be
+            right. That&apos;s where you come in.
           </p>
         </div>
 
@@ -49,8 +49,8 @@ export default function Home() {
           className="animate-fadeIn"
           style={{ animationDelay: "500ms" }}
         >
-          <p className="text-sm font-extralight text-white/30 tracking-wider mb-8">
-            Help us choose our logo by ranking your top 3 favourites.
+          <p className="text-sm font-extralight text-white/50 tracking-wider mb-8">
+            Rank your top 3 logo choices to help shape our brand.
           </p>
           <Link
             href="/vote"
