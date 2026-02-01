@@ -1,9 +1,11 @@
 import Link from "next/link";
+import { GeometricBg } from "@/components/geometric-bg";
 
 export default function Home() {
   return (
-    <main className="min-h-screen flex items-center justify-center">
-      <div className="max-w-2xl mx-auto px-6 py-20 text-center">
+    <main className="min-h-screen flex items-center justify-center relative">
+      <GeometricBg />
+      <div className="max-w-2xl mx-auto px-6 py-20 text-center relative z-10">
         {/* Logo */}
         <div className="animate-fadeIn">
           <h1 className="text-7xl md:text-8xl font-extralight text-white tracking-tight mb-8">
